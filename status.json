@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-01T01:49:52.737Z",
+  "at": "2026-12-01T02:19:52.750Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
   "paused": false,
   "koin": 4958.56879232,
   "vhp": 0,
-  "mana": 4805.55245408,
+  "mana": 4826.17195076,
   "node": {
-    "height": 41531858,
-    "lagSec": -3,
+    "height": 41532429,
+    "lagSec": 0,
     "kind": "local node"
   },
   "today": {
@@ -17,8 +17,8 @@
     "koinOnVhp": 0,
     "extraVhp": 0,
     "vhpSent": 0,
-    "loops": 84,
-    "loopProfit": 52.862427859999976
+    "loops": 74,
+    "loopProfit": 49.562369339999975
   },
   "totals": {
     "since": "2026-12-01T00:19:52.330Z",
