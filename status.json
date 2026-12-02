@@ -1,31 +1,31 @@
 {
-  "at": "2026-12-02T11:51:17.417Z",
+  "at": "2026-12-02T12:21:17.416Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
   "paused": false,
-  "koin": 719.73723767,
-  "vhp": 0.00520465,
-  "mana": 534.32311168,
+  "koin": 718.72674202,
+  "vhp": 0.00522892,
+  "mana": 532.12986915,
   "node": {
-    "height": 41571471,
+    "height": 41572083,
     "lagSec": -3,
     "kind": "local node"
   },
   "today": {
-    "buys": 17,
-    "koinOnVhp": 31217.55196137,
-    "extraVhp": 2250.36133279,
-    "vhpSent": 33467.91329416,
+    "buys": 18,
+    "koinOnVhp": 31218.56245702,
+    "extraVhp": 2250.3966197199998,
+    "vhpSent": 33468.95907673999,
     "loops": 22,
     "loopProfit": 2711.6557013700003
   },
   "periods": {
     "d1": {
-      "buys": 17,
-      "koinOnVhp": 31217.55196137,
-      "vhpGot": 33467.91329416,
-      "extraVhp": 2250.36133279,
+      "buys": 18,
+      "koinOnVhp": 31218.56245702,
+      "vhpGot": 33468.95907673999,
+      "extraVhp": 2250.3966197199998,
       "loops": 22,
       "loopProfitKoin": 2711.6557013700003,
       "other": {
@@ -44,10 +44,10 @@
       }
     },
     "d7": {
-      "buys": 19,
-      "koinOnVhp": 31859.913808150002,
-      "vhpGot": 34111.64070646,
-      "extraVhp": 2251.72689831,
+      "buys": 20,
+      "koinOnVhp": 31860.924303800002,
+      "vhpGot": 34112.686489039996,
+      "extraVhp": 2251.76218524,
       "loops": 235,
       "loopProfitKoin": 2814.25968744,
       "other": {
@@ -66,10 +66,10 @@
       }
     },
     "d30": {
-      "buys": 19,
-      "koinOnVhp": 31859.913808150002,
-      "vhpGot": 34111.64070646,
-      "extraVhp": 2251.72689831,
+      "buys": 20,
+      "koinOnVhp": 31860.924303800002,
+      "vhpGot": 34112.686489039996,
+      "extraVhp": 2251.76218524,
       "loops": 235,
       "loopProfitKoin": 2814.25968744,
       "other": {
@@ -88,10 +88,10 @@
       }
     },
     "all": {
-      "buys": 19,
-      "koinOnVhp": 31859.913808150002,
-      "vhpGot": 34111.64070646,
-      "extraVhp": 2251.72689831,
+      "buys": 20,
+      "koinOnVhp": 31860.924303800002,
+      "vhpGot": 34112.686489039996,
+      "extraVhp": 2251.76218524,
       "loops": 235,
       "loopProfitKoin": 2814.25968744,
       "other": {
@@ -113,13 +113,13 @@
   },
   "totals": {
     "since": "2026-12-02T05:51:17.301Z",
-    "buys": 7,
-    "koinSpent": 386.10011532,
-    "vhpGot": 400.10224734,
-    "extraVhpVsBurn": 14.00213202,
+    "buys": 8,
+    "koinSpent": 387.11061097,
+    "vhpGot": 401.14802992,
+    "extraVhpVsBurn": 14.03741895,
     "loops": 0,
     "loopProfitKoin": 0,
-    "skipped": 4387,
+    "skipped": 4753,
     "errors": 0,
     "refills": 0,
     "refilledKoin": 0,
