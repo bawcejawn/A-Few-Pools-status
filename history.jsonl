@@ -95,3 +95,4 @@
 {"at":"2026-12-02T22:42:37.034Z","koin":1087.0554732,"vhp":0,"paused":false,"lag":-2,"today":{"buys":23,"koinOnVhp":5184.3522484899995,"extraVhp":156.35870005000004,"vhpSent":5340.710948540001,"loops":31,"loopProfit":804.3748725699999}}
 {"at":"2026-12-02T23:12:37.047Z","koin":1087.0554732,"vhp":0,"paused":false,"lag":0,"today":{"buys":21,"koinOnVhp":4157.43480549,"extraVhp":109.66923320999999,"vhpSent":4267.1040387,"loops":21,"loopProfit":23.037697620000003}}
 {"at":"2026-12-02T23:42:37.057Z","koin":1087.0554732,"vhp":0,"paused":false,"lag":-2,"today":{"buys":21,"koinOnVhp":4157.43480549,"extraVhp":109.66923320999999,"vhpSent":4267.1040387,"loops":21,"loopProfit":23.037697620000003}}
+{"at":"2026-12-03T00:12:37.057Z","koin":1456.55373126,"vhp":0,"paused":false,"lag":-3,"today":{"buys":21,"koinOnVhp":4157.43480549,"extraVhp":109.66923320999999,"vhpSent":4267.1040387,"loops":14,"loopProfit":0.12528571}}
