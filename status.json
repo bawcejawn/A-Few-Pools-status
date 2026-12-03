@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-03T04:14:41.194Z",
+  "at": "2026-12-03T04:44:26.196Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
   "paused": false,
-  "koin": 1456.63016021,
+  "koin": 1456.63323145,
   "vhp": 0,
-  "mana": 1233.8215512,
+  "mana": 1230.22463262,
   "node": {
-    "height": 41590551,
-    "lagSec": -2,
+    "height": 41591092,
+    "lagSec": 0,
     "kind": "local node"
   },
   "today": {
@@ -17,8 +17,8 @@
     "koinOnVhp": 3718.67387226,
     "extraVhp": 92.30707761999999,
     "vhpSent": 3810.98094988,
-    "loops": 14,
-    "loopProfit": 0.19385877
+    "loops": 16,
+    "loopProfit": 0.19693001000000002
   },
   "periods": {
     "d1": {
@@ -26,8 +26,8 @@
       "koinOnVhp": 3718.67387226,
       "vhpGot": 3810.98094988,
       "extraVhp": 92.30707761999999,
-      "loops": 14,
-      "loopProfitKoin": 0.19385877,
+      "loops": 16,
+      "loopProfitKoin": 0.19693001000000002,
       "other": {
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
           "loops": 7,
@@ -44,8 +44,8 @@
       "koinOnVhp": 35191.47979730001,
       "vhpGot": 37521.473736019994,
       "extraVhp": 2329.99393872,
-      "loops": 249,
-      "loopProfitKoin": 2814.4535462100002,
+      "loops": 251,
+      "loopProfitKoin": 2814.45661745,
       "other": {
         "17t977jJZ7DYKPQsjqtStbpvmde1DditXW": {
           "loops": 11,
@@ -70,8 +70,8 @@
       "koinOnVhp": 35191.47979730001,
       "vhpGot": 37521.473736019994,
       "extraVhp": 2329.99393872,
-      "loops": 249,
-      "loopProfitKoin": 2814.4535462100002,
+      "loops": 251,
+      "loopProfitKoin": 2814.45661745,
       "other": {
         "17t977jJZ7DYKPQsjqtStbpvmde1DditXW": {
           "loops": 11,
@@ -96,8 +96,8 @@
       "koinOnVhp": 35191.47979730001,
       "vhpGot": 37521.473736019994,
       "extraVhp": 2329.99393872,
-      "loops": 249,
-      "loopProfitKoin": 2814.4535462100002,
+      "loops": 251,
+      "loopProfitKoin": 2814.45661745,
       "other": {
         "17t977jJZ7DYKPQsjqtStbpvmde1DditXW": {
           "loops": 11,
@@ -125,8 +125,8 @@
     "koinSpent": 0,
     "vhpGot": 0,
     "extraVhpVsBurn": 0,
-    "loops": 0,
-    "loopProfitKoin": 0,
+    "loops": 2,
+    "loopProfitKoin": 0.00307124,
     "skipped": 0,
     "errors": 0,
     "refills": 0,
