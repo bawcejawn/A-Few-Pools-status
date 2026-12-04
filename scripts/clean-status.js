@@ -20,9 +20,10 @@ const periods = o => (o && typeof o === 'object'
 // Which code the bot runs (from update-bot.bat): a 40-hex commit id and an ISO time only
 const version = v => (v && typeof v === 'object' && str(v.commit, /^[0-9a-f]{40}$/, 40)
   ? { commit: v.commit, at: str(v.at, /^\d{4}-\d\d-\d\dT[\d:.]+Z$/, 30) } : null);
-// "I'm alive" numbers: price checks since the last report and the best gaps seen vs the levels that make it trade
+// "I'm alive" numbers: price checks since the last report. The bot's trade levels and the best gaps it saw are
+// never published (Carl 2026-12-04: don't give away the thresholds); only counts and the last check's time.
 const watch = w => (w && typeof w === 'object'
-  ? { ...pick(w, ['minutes', 'scans', 'errors', 'vhpBestPct', 'vhpBuyAtPct', 'loopBestKoin', 'loopMinKoin']),
+  ? { ...pick(w, ['minutes', 'scans', 'errors']),
     lastScanAt: str(w.lastScanAt, /^\d{4}-\d\d-\d\dT[\d:.]+Z$/, 30) }
   : null);
 let d = ''; process.stdin.on('data', c => (d += c)).on('end', () => {
