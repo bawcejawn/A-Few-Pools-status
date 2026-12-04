@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-04T00:32:45.182Z",
+  "at": "2026-12-04T01:02:45.187Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
   "paused": false,
   "koin": 1464.11723243,
   "vhp": 0,
-  "mana": 1298.36488362,
+  "mana": 1304.46022057,
   "node": {
-    "height": 41614170,
-    "lagSec": -4,
+    "height": 41614737,
+    "lagSec": -2,
     "kind": "local node"
   },
   "today": {
