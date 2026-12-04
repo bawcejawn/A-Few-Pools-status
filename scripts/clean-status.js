@@ -17,6 +17,14 @@ const period = o => {
 const periods = o => (o && typeof o === 'object'
   ? { d1: period(o.d1), d7: period(o.d7), d30: period(o.d30), all: period(o.all), since: str(o.since, /^\d{4}-\d\d-\d\dT[\d:.]+Z$/, 30) }
   : null);
+// Which code the bot runs (from update-bot.bat): a 40-hex commit id and an ISO time only
+const version = v => (v && typeof v === 'object' && str(v.commit, /^[0-9a-f]{40}$/, 40)
+  ? { commit: v.commit, at: str(v.at, /^\d{4}-\d\d-\d\dT[\d:.]+Z$/, 30) } : null);
+// "I'm alive" numbers: price checks since the last report and the best gaps seen vs the levels that make it trade
+const watch = w => (w && typeof w === 'object'
+  ? { ...pick(w, ['minutes', 'scans', 'errors', 'vhpBestPct', 'vhpBuyAtPct', 'loopBestKoin', 'loopMinKoin']),
+    lastScanAt: str(w.lastScanAt, /^\d{4}-\d\d-\d\dT[\d:.]+Z$/, 30) }
+  : null);
 let d = ''; process.stdin.on('data', c => (d += c)).on('end', () => {
   let s; try { s = JSON.parse(d); } catch (e) { console.error('heartbeat is not JSON'); process.exit(1); }
   const at = str(s.at, /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d+)?Z$/, 30);
@@ -27,7 +35,7 @@ let d = ''; process.stdin.on('data', c => (d += c)).on('end', () => {
     address: str(s.address, ADDR, 40), producer: str(s.producer, ADDR, 40), paused: s.paused === true,
     koin: num(s.koin), vhp: num(s.vhp), mana: num(s.mana), node,
     today: pick(s.today, ['buys', 'koinOnVhp', 'extraVhp', 'vhpSent', 'loops', 'loopProfit']),
-    periods: periods(s.periods),
+    periods: periods(s.periods), version: version(s.version), watch: watch(s.watch),
     totals: { since: str(s.totals && s.totals.since, /^\d{4}-\d\d-\d\dT[\d:.]+Z$/, 30),
       ...pick(s.totals, ['buys', 'koinSpent', 'vhpGot', 'extraVhpVsBurn', 'loops', 'loopProfitKoin', 'skipped', 'errors', 'refills', 'refilledKoin', 'paperKoin', 'paperVhpSent']) },
   };
