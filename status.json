@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T08:27:14.967Z",
+  "at": "2026-12-04T08:57:14.983Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
@@ -8,8 +8,8 @@
   "vhp": 0,
   "mana": 7870.73349917,
   "node": {
-    "height": 41623383,
-    "lagSec": -1,
+    "height": 41624006,
+    "lagSec": -3,
     "kind": "local node"
   },
   "today": {
