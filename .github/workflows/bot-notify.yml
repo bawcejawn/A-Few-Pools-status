@@ -25,12 +25,13 @@ jobs:
           path: main
           persist-credentials: false
       - name: Check and store status
+        # The raw heartbeat is read from the event file, never put in env: GitHub prints a step's env values in the
+        # PUBLIC run log, so anything the cleaner drops (Carl 2026-12-04: never the bot's levels or gaps) stayed visible there.
         env:
-          STATUS: ${{ github.event.client_payload.body }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
-          printf '%s' "$STATUS" | node main/scripts/clean-status.js > /tmp/status.json
+          node -e 'const e=JSON.parse(require("fs").readFileSync(process.env.GITHUB_EVENT_PATH,"utf8"));process.stdout.write(String((e.client_payload||{}).body||""))' | node main/scripts/clean-status.js > /tmp/status.json
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           url="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
