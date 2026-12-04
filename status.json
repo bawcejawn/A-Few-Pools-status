@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T14:27:15.055Z",
+  "at": "2026-12-04T14:49:18.843Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
@@ -8,8 +8,8 @@
   "vhp": 0,
   "mana": 7870.73349917,
   "node": {
-    "height": 41630374,
-    "lagSec": -4,
+    "height": 41630799,
+    "lagSec": 1,
     "kind": "local node"
   },
   "today": {
@@ -17,8 +17,8 @@
     "koinOnVhp": 0,
     "extraVhp": 0,
     "vhpSent": 0,
-    "loops": 20,
-    "loopProfit": 6.285411460000001
+    "loops": 15,
+    "loopProfit": 3.5302097399999997
   },
   "periods": {
     "d1": {
@@ -26,13 +26,9 @@
       "koinOnVhp": 0,
       "vhpGot": 0,
       "extraVhp": 0,
-      "loops": 20,
-      "loopProfitKoin": 6.285411460000001,
+      "loops": 15,
+      "loopProfitKoin": 3.5302097399999997,
       "other": {
-        "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
-          "loops": 2,
-          "profit": 0.00281994
-        },
         "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
           "loops": 1,
           "profit": 0.00612032
@@ -124,12 +120,21 @@
     "since": "2026-11-29T20:42:36.646Z"
   },
   "version": {
-    "commit": "bf506e5225627db11d777bd442b55cad3e57ffb8",
-    "at": "2026-12-04T05:27:04.940Z"
+    "commit": "78f1afe2395c3ad617b3ba99c880c3b3c266ed6e",
+    "at": "2026-12-04T14:45:26.964Z"
   },
-  "watch": null,
+  "watch": {
+    "minutes": 0,
+    "scans": 4,
+    "errors": 0,
+    "vhpBestPct": 0.001,
+    "vhpBuyAtPct": 1,
+    "loopBestKoin": 0.000722,
+    "loopMinKoin": 0.001,
+    "lastScanAt": "2026-12-04T14:49:16.720Z"
+  },
   "totals": {
-    "since": "2026-12-04T05:27:14.832Z",
+    "since": "2026-12-04T14:49:03.799Z",
     "buys": 0,
     "koinSpent": 0,
     "vhpGot": 0,
