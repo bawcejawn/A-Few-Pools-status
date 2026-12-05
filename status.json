@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T14:48:11.589Z",
+  "at": "2026-12-05T15:16:06.739Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
@@ -8,8 +8,8 @@
   "vhp": 0,
   "mana": 8491.88948677,
   "node": {
-    "height": 41658739,
-    "lagSec": 19,
+    "height": 41659262,
+    "lagSec": -1,
     "kind": "local node"
   },
   "today": {
@@ -17,8 +17,8 @@
     "koinOnVhp": 0,
     "extraVhp": 0,
     "vhpSent": 0,
-    "loops": 44,
-    "loopProfit": 4.17723826
+    "loops": 35,
+    "loopProfit": 2.52903589
   },
   "periods": {
     "d1": {
@@ -26,16 +26,12 @@
       "koinOnVhp": 0,
       "vhpGot": 0,
       "extraVhp": 0,
-      "loops": 44,
-      "loopProfitKoin": 4.17723826,
+      "loops": 35,
+      "loopProfitKoin": 2.52903589,
       "other": {
         "17t977jJZ7DYKPQsjqtStbpvmde1DditXW": {
-          "loops": 9,
-          "profit": 844.41850076
-        },
-        "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
-          "loops": 15,
-          "profit": 0.006898560000000001
+          "loops": 6,
+          "profit": 22.92651151
         },
         "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
           "loops": 5,
@@ -44,6 +40,10 @@
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
           "loops": 2,
           "profit": 8.4e-7
+        },
+        "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
+          "loops": 12,
+          "profit": 0.005500920000000001
         }
       }
     },
@@ -128,17 +128,17 @@
     "since": "2026-11-29T20:42:36.646Z"
   },
   "version": {
-    "commit": "2b5d8a2c43d1540bb35e7ab7be189bd977e36b52",
-    "at": "2026-12-05T06:18:07.308Z"
+    "commit": "fecadb64aee980cac1247d634e933c0448875ddf",
+    "at": "2026-12-05T15:15:46.704Z"
   },
   "watch": {
-    "minutes": 30,
-    "scans": 353,
+    "minutes": 0,
+    "scans": 3,
     "errors": 0,
-    "lastScanAt": "2026-12-05T14:47:51.990Z"
+    "lastScanAt": "2026-12-05T15:16:05.187Z"
   },
   "totals": {
-    "since": "2026-12-05T06:18:11.080Z",
+    "since": "2026-12-05T15:15:51.606Z",
     "buys": 0,
     "koinSpent": 0,
     "vhpGot": 0,
@@ -146,7 +146,7 @@
     "loops": 0,
     "loopProfitKoin": 0,
     "skipped": 0,
-    "errors": 2,
+    "errors": 0,
     "refills": 0,
     "refilledKoin": 0,
     "paperKoin": null,
