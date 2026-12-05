@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-05T03:24:06.627Z",
+  "at": "2026-12-05T03:54:06.628Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
   "paused": false,
   "koin": 8491.88948677,
   "vhp": 0,
-  "mana": 8469.62756335,
+  "mana": 8481.32084979,
   "node": {
-    "height": 41645451,
-    "lagSec": 4,
+    "height": 41646044,
+    "lagSec": -3,
     "kind": "local node"
   },
   "today": {
@@ -34,16 +34,16 @@
           "profit": 844.41850076
         },
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
-          "loops": 10,
-          "profit": 0.00447314
+          "loops": 15,
+          "profit": 0.006898560000000001
         },
         "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
           "loops": 5,
           "profit": 0.28870229
         },
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
-          "loops": 1,
-          "profit": 8.3e-7
+          "loops": 2,
+          "profit": 8.4e-7
         }
       }
     },
@@ -60,12 +60,12 @@
           "profit": 849.9206662600001
         },
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
-          "loops": 4,
-          "profit": 0.00000222
+          "loops": 5,
+          "profit": 0.00000223
         },
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
-          "loops": 27,
-          "profit": 0.00961903
+          "loops": 32,
+          "profit": 0.01204445
         },
         "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
           "loops": 8,
@@ -86,12 +86,12 @@
           "profit": 849.9206662600001
         },
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
-          "loops": 4,
-          "profit": 0.00000222
+          "loops": 5,
+          "profit": 0.00000223
         },
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
-          "loops": 27,
-          "profit": 0.00961903
+          "loops": 32,
+          "profit": 0.01204445
         },
         "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
           "loops": 8,
@@ -112,12 +112,12 @@
           "profit": 849.9206662600001
         },
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
-          "loops": 4,
-          "profit": 0.00000222
+          "loops": 5,
+          "profit": 0.00000223
         },
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
-          "loops": 27,
-          "profit": 0.00961903
+          "loops": 32,
+          "profit": 0.01204445
         },
         "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
           "loops": 8,
@@ -133,9 +133,9 @@
   },
   "watch": {
     "minutes": 30,
-    "scans": 381,
+    "scans": 356,
     "errors": 0,
-    "lastScanAt": "2026-12-05T03:24:01.133Z"
+    "lastScanAt": "2026-12-05T03:54:06.106Z"
   },
   "totals": {
     "since": "2026-12-05T02:24:06.578Z",
@@ -143,7 +143,7 @@
     "koinSpent": 0,
     "vhpGot": 0,
     "extraVhpVsBurn": 0,
-    "loops": 6,
+    "loops": 12,
     "loopProfitKoin": 0.73586408,
     "skipped": 0,
     "errors": 0,
