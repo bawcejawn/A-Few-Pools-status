@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T05:54:06.639Z",
+  "at": "2026-12-05T06:18:26.505Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
@@ -8,7 +8,7 @@
   "vhp": 0,
   "mana": 8491.88948677,
   "node": {
-    "height": 41648355,
+    "height": 41648869,
     "lagSec": -3,
     "kind": "local node"
   },
@@ -128,23 +128,23 @@
     "since": "2026-11-29T20:42:36.646Z"
   },
   "version": {
-    "commit": "3655c379e637805ace03ec8b054d2e934f434d58",
-    "at": "2026-12-05T02:23:38.102Z"
+    "commit": "2b5d8a2c43d1540bb35e7ab7be189bd977e36b52",
+    "at": "2026-12-05T06:18:07.308Z"
   },
   "watch": {
-    "minutes": 30,
-    "scans": 368,
+    "minutes": 0,
+    "scans": 2,
     "errors": 0,
-    "lastScanAt": "2026-12-05T05:54:06.578Z"
+    "lastScanAt": "2026-12-05T06:18:24.497Z"
   },
   "totals": {
-    "since": "2026-12-05T02:24:06.578Z",
+    "since": "2026-12-05T06:18:11.080Z",
     "buys": 0,
     "koinSpent": 0,
     "vhpGot": 0,
     "extraVhpVsBurn": 0,
-    "loops": 12,
-    "loopProfitKoin": 0.73586408,
+    "loops": 0,
+    "loopProfitKoin": 0,
     "skipped": 0,
     "errors": 0,
     "refills": 0,
