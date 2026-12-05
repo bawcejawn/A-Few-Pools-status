@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T23:15:51.802Z",
+  "at": "2026-12-05T23:45:51.813Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
@@ -8,8 +8,8 @@
   "vhp": 0,
   "mana": 8494.76538908,
   "node": {
-    "height": 41668517,
-    "lagSec": -1,
+    "height": 41669109,
+    "lagSec": 1,
     "kind": "local node"
   },
   "today": {
@@ -133,9 +133,9 @@
   },
   "watch": {
     "minutes": 30,
-    "scans": 346,
+    "scans": 353,
     "errors": 0,
-    "lastScanAt": "2026-12-05T23:15:51.147Z"
+    "lastScanAt": "2026-12-05T23:45:49.330Z"
   },
   "totals": {
     "since": "2026-12-05T15:15:51.606Z",
