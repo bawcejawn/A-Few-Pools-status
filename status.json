@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-07T23:58:50.801Z",
+  "at": "2026-12-08T00:28:50.811Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
   "paused": false,
   "koin": 10001.72490887,
   "vhp": 0,
-  "mana": 9191.42820302,
+  "mana": 9213.6031202,
   "node": {
-    "height": 41725361,
+    "height": 41725963,
     "lagSec": -1,
     "kind": "local node"
   },
@@ -40,6 +40,10 @@
         "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
           "loops": 4,
           "profit": 0.00011051999999999999
+        },
+        "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
+          "loops": 3,
+          "profit": 9e-8
         }
       }
     },
@@ -52,8 +56,8 @@
       "loopProfitKoin": 2875.37763414,
       "other": {
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
-          "loops": 15,
-          "profit": 0.0002690199999999999
+          "loops": 18,
+          "profit": 0.0002691099999999999
         },
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
           "loops": 59,
@@ -82,8 +86,8 @@
           "profit": 3818.65813588
         },
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
-          "loops": 15,
-          "profit": 0.0002690199999999999
+          "loops": 18,
+          "profit": 0.0002691099999999999
         },
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
           "loops": 59,
@@ -108,8 +112,8 @@
           "profit": 3818.65813588
         },
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
-          "loops": 15,
-          "profit": 0.0002690199999999999
+          "loops": 18,
+          "profit": 0.0002691099999999999
         },
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
           "loops": 59,
@@ -129,9 +133,9 @@
   },
   "watch": {
     "minutes": 30,
-    "scans": 291,
+    "scans": 379,
     "errors": 0,
-    "lastScanAt": "2026-12-07T23:58:48.075Z"
+    "lastScanAt": "2026-12-08T00:28:49.851Z"
   },
   "totals": {
     "since": "2026-12-07T14:58:50.614Z",
@@ -139,7 +143,7 @@
     "koinSpent": 0,
     "vhpGot": 0,
     "extraVhpVsBurn": 0,
-    "loops": 159,
+    "loops": 162,
     "loopProfitKoin": 1.15634053,
     "skipped": 1,
     "errors": 0,
