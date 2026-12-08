@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-08T22:39:16.055Z",
+  "at": "2026-12-08T23:09:16.056Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
@@ -8,8 +8,8 @@
   "vhp": 0,
   "mana": 10015.55137648,
   "node": {
-    "height": 41751856,
-    "lagSec": 0,
+    "height": 41752445,
+    "lagSec": -3,
     "kind": "local node"
   },
   "today": {
@@ -17,8 +17,8 @@
     "koinOnVhp": 0,
     "extraVhp": 0,
     "vhpSent": 0,
-    "loops": 255,
-    "loopProfit": 14.982808139999998
+    "loops": 188,
+    "loopProfit": 14.590540609999996
   },
   "periods": {
     "d1": {
@@ -26,34 +26,34 @@
       "koinOnVhp": 0,
       "vhpGot": 0,
       "extraVhp": 0,
-      "loops": 255,
-      "loopProfitKoin": 14.982808139999998,
+      "loops": 188,
+      "loopProfitKoin": 14.590540609999996,
       "other": {
-        "17t977jJZ7DYKPQsjqtStbpvmde1DditXW": {
-          "loops": 5,
-          "profit": 61.43118641
+        "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
+          "loops": 8,
+          "profit": 0.13078066
         },
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
-          "loops": 16,
-          "profit": 0.10204023999999999
-        },
-        "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
-          "loops": 10,
-          "profit": 0.1308034
+          "loops": 14,
+          "profit": 0.10186906999999998
         },
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
           "loops": 24,
           "profit": 0.00021578999999999997
+        },
+        "17t977jJZ7DYKPQsjqtStbpvmde1DditXW": {
+          "loops": 3,
+          "profit": 55.73147842000001
         }
       }
     },
     "d7": {
-      "buys": 23,
-      "koinOnVhp": 5184.3522484899995,
-      "vhpGot": 5340.710948540001,
-      "extraVhp": 156.35870005000004,
-      "loops": 523,
-      "loopProfitKoin": 978.9844257599997,
+      "buys": 21,
+      "koinOnVhp": 4157.43480549,
+      "vhpGot": 4267.1040387,
+      "extraVhp": 109.66923320999999,
+      "loops": 513,
+      "loopProfitKoin": 197.6472508099998,
       "other": {
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
           "loops": 39,
@@ -133,9 +133,9 @@
   },
   "watch": {
     "minutes": 30,
-    "scans": 373,
+    "scans": 364,
     "errors": 0,
-    "lastScanAt": "2026-12-08T22:39:14.803Z"
+    "lastScanAt": "2026-12-08T23:09:13.589Z"
   },
   "totals": {
     "since": "2026-12-08T15:39:15.908Z",
