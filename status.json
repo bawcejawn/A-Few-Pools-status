@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T08:39:16.160Z",
+  "at": "2026-12-09T09:09:16.162Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
@@ -8,8 +8,8 @@
   "vhp": 0,
   "mana": 15409.01162584,
   "node": {
-    "height": 41763438,
-    "lagSec": -2,
+    "height": 41764040,
+    "lagSec": -1,
     "kind": "local node"
   },
   "today": {
@@ -17,8 +17,8 @@
     "koinOnVhp": 4609.86532725,
     "extraVhp": 35.10862331,
     "vhpSent": 4644.97395056,
-    "loops": 122,
-    "loopProfit": 15.088156719999985
+    "loops": 114,
+    "loopProfit": 15.047441939999983
   },
   "periods": {
     "d1": {
@@ -26,17 +26,9 @@
       "koinOnVhp": 4609.86532725,
       "vhpGot": 4644.97395056,
       "extraVhp": 35.10862331,
-      "loops": 122,
-      "loopProfitKoin": 15.088156719999985,
+      "loops": 114,
+      "loopProfitKoin": 15.047441939999983,
       "other": {
-        "17t977jJZ7DYKPQsjqtStbpvmde1DditXW": {
-          "loops": 9,
-          "profit": 2555.71761121
-        },
-        "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
-          "loops": 18,
-          "profit": 0.22386341999999995
-        },
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
           "loops": 14,
           "profit": 0.00020870999999999997
@@ -44,14 +36,22 @@
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
           "loops": 24,
           "profit": 0.10551717999999996
+        },
+        "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
+          "loops": 17,
+          "profit": 0.22382983999999997
+        },
+        "17t977jJZ7DYKPQsjqtStbpvmde1DditXW": {
+          "loops": 6,
+          "profit": 2499.9861327900003
         }
       }
     },
     "d7": {
-      "buys": 17,
-      "koinOnVhp": 7945.44689443,
-      "vhpGot": 8058.962853960001,
-      "extraVhp": 113.51595953,
+      "buys": 16,
+      "koinOnVhp": 7944.44135502,
+      "vhpGot": 8057.92217261,
+      "extraVhp": 113.48081759,
       "loops": 591,
       "loopProfitKoin": 178.05255961999984,
       "other": {
@@ -133,9 +133,9 @@
   },
   "watch": {
     "minutes": 30,
-    "scans": 375,
+    "scans": 376,
     "errors": 0,
-    "lastScanAt": "2026-12-09T08:39:15.311Z"
+    "lastScanAt": "2026-12-09T09:09:13.698Z"
   },
   "totals": {
     "since": "2026-12-08T15:39:15.908Z",
