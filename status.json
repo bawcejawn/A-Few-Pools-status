@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T17:06:20.561Z",
+  "at": "2026-12-09T17:36:20.564Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
@@ -8,8 +8,8 @@
   "vhp": 0,
   "mana": 15409.01162584,
   "node": {
-    "height": 41773288,
-    "lagSec": 7,
+    "height": 41773860,
+    "lagSec": 3,
     "kind": "local node"
   },
   "today": {
@@ -17,8 +17,8 @@
     "koinOnVhp": 4609.86532725,
     "extraVhp": 35.10862331,
     "vhpSent": 4644.97395056,
-    "loops": 98,
-    "loopProfit": 5.94928983
+    "loops": 88,
+    "loopProfit": 3.3255766100000015
   },
   "periods": {
     "d1": {
@@ -26,20 +26,20 @@
       "koinOnVhp": 4609.86532725,
       "vhpGot": 4644.97395056,
       "extraVhp": 35.10862331,
-      "loops": 98,
-      "loopProfitKoin": 5.94928983,
+      "loops": 88,
+      "loopProfitKoin": 3.3255766100000015,
       "other": {
-        "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
-          "loops": 13,
-          "profit": 0.22149600999999997
+        "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
+          "loops": 12,
+          "profit": 0.003754609999999999
         },
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
-          "loops": 6,
-          "profit": 0.00000921
+          "loops": 3,
+          "profit": 0.0000011
         },
-        "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
-          "loops": 19,
-          "profit": 0.019756850000000006
+        "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
+          "loops": 12,
+          "profit": 0.09317054000000001
         },
         "17t977jJZ7DYKPQsjqtStbpvmde1DditXW": {
           "loops": 6,
@@ -56,8 +56,8 @@
       "loopProfitKoin": 178.03575514999983,
       "other": {
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
-          "loops": 75,
-          "profit": 0.19307177999999994
+          "loops": 74,
+          "profit": 0.19235632999999994
         },
         "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
           "loops": 42,
@@ -133,9 +133,9 @@
   },
   "watch": {
     "minutes": 30,
-    "scans": 345,
+    "scans": 357,
     "errors": 0,
-    "lastScanAt": "2026-12-09T17:06:13.635Z"
+    "lastScanAt": "2026-12-09T17:36:17.709Z"
   },
   "totals": {
     "since": "2026-12-09T15:06:20.471Z",
