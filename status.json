@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T07:39:16.155Z",
+  "at": "2026-12-09T08:39:16.160Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
@@ -8,8 +8,8 @@
   "vhp": 0,
   "mana": 15409.01162584,
   "node": {
-    "height": 41762218,
-    "lagSec": -4,
+    "height": 41763438,
+    "lagSec": -2,
     "kind": "local node"
   },
   "today": {
@@ -17,8 +17,8 @@
     "koinOnVhp": 4609.86532725,
     "extraVhp": 35.10862331,
     "vhpSent": 4644.97395056,
-    "loops": 152,
-    "loopProfit": 15.879401399999983
+    "loops": 122,
+    "loopProfit": 15.088156719999985
   },
   "periods": {
     "d1": {
@@ -26,13 +26,9 @@
       "koinOnVhp": 4609.86532725,
       "vhpGot": 4644.97395056,
       "extraVhp": 35.10862331,
-      "loops": 152,
-      "loopProfitKoin": 15.879401399999983,
+      "loops": 122,
+      "loopProfitKoin": 15.088156719999985,
       "other": {
-        "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
-          "loops": 19,
-          "profit": 0.00021545999999999997
-        },
         "17t977jJZ7DYKPQsjqtStbpvmde1DditXW": {
           "loops": 9,
           "profit": 2555.71761121
@@ -41,6 +37,10 @@
           "loops": 18,
           "profit": 0.22386341999999995
         },
+        "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
+          "loops": 14,
+          "profit": 0.00020870999999999997
+        },
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
           "loops": 24,
           "profit": 0.10551717999999996
@@ -48,10 +48,10 @@
       }
     },
     "d7": {
-      "buys": 18,
-      "koinOnVhp": 7946.450934199999,
-      "vhpGot": 8060.00199028,
-      "extraVhp": 113.55105608,
+      "buys": 17,
+      "koinOnVhp": 7945.44689443,
+      "vhpGot": 8058.962853960001,
+      "extraVhp": 113.51595953,
       "loops": 591,
       "loopProfitKoin": 178.05255961999984,
       "other": {
@@ -133,9 +133,9 @@
   },
   "watch": {
     "minutes": 30,
-    "scans": 346,
+    "scans": 375,
     "errors": 0,
-    "lastScanAt": "2026-12-09T07:39:08.873Z"
+    "lastScanAt": "2026-12-09T08:39:15.311Z"
   },
   "totals": {
     "since": "2026-12-08T15:39:15.908Z",
