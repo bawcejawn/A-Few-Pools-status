@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T15:36:20.554Z",
+  "at": "2026-12-09T16:06:20.552Z",
   "mode": "live",
   "address": "17sSArs9dkLDbDjt9Vj3vjKz3Uw3o7pvQJ",
   "producer": "1DAHmrQJMAbn4FmMMrew78wPUizjVdbBrd",
@@ -8,7 +8,7 @@
   "vhp": 0,
   "mana": 15409.01162584,
   "node": {
-    "height": 41771585,
+    "height": 41772191,
     "lagSec": -3,
     "kind": "local node"
   },
@@ -17,8 +17,8 @@
     "koinOnVhp": 4609.86532725,
     "extraVhp": 35.10862331,
     "vhpSent": 4644.97395056,
-    "loops": 113,
-    "loopProfit": 15.030802549999985
+    "loops": 106,
+    "loopProfit": 12.800567259999985
   },
   "periods": {
     "d1": {
@@ -26,16 +26,16 @@
       "koinOnVhp": 4609.86532725,
       "vhpGot": 4644.97395056,
       "extraVhp": 35.10862331,
-      "loops": 113,
-      "loopProfitKoin": 15.030802549999985,
+      "loops": 106,
+      "loopProfitKoin": 12.800567259999985,
       "other": {
         "1Tf1QKv3gVYLjq34yURSHw5ErTYbFjqTG": {
-          "loops": 14,
-          "profit": 0.00020870999999999997
+          "loops": 10,
+          "profit": 0.00020822999999999998
         },
         "1N8iYrYEJdCVK1rhbqv3qZUzHcpoeKmFnj": {
-          "loops": 24,
-          "profit": 0.10551717999999996
+          "loops": 22,
+          "profit": 0.10456544999999996
         },
         "12VoHz41a4HtfiyhTWbg9RXqGMRbYk6pXh": {
           "loops": 17,
@@ -48,10 +48,10 @@
       }
     },
     "d7": {
-      "buys": 7,
-      "koinOnVhp": 5678.21652517,
-      "vhpGot": 5730.19452947,
-      "extraVhp": 51.9780043,
+      "buys": 5,
+      "koinOnVhp": 5380.89282155,
+      "vhpGot": 5427.40206082,
+      "extraVhp": 46.50923927,
       "loops": 586,
       "loopProfitKoin": 178.03575514999983,
       "other": {
@@ -133,9 +133,9 @@
   },
   "watch": {
     "minutes": 30,
-    "scans": 348,
+    "scans": 379,
     "errors": 0,
-    "lastScanAt": "2026-12-09T15:36:20.458Z"
+    "lastScanAt": "2026-12-09T16:06:16.151Z"
   },
   "totals": {
     "since": "2026-12-09T15:06:20.471Z",
